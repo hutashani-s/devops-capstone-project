@@ -1,9 +1,26 @@
-# DevOps Capstone Template
+# devops-capstone-project
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
 
 This repository contains the starter code for the project in [**IBM-CD0285EN-SkillsNetwork DevOps Capstone Project**](https://www.coursera.org/learn/devops-capstone-project?specialization=devops-and-software-engineering) which is part of the [**IBM DevOps and Software Engineering Professional Certificate**](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
+
+## Description
+
+This is the Capstone Project for the IBM DevOps and Software Engineering Professional Certificate on Coursera. The project moves from planning to production deployment across four sprints:
+1. Sprint 0 — Agile Planning:
+   - Scope requirements,
+   - organize the backlog,
+   - and plan sprint deliverables using Agile practices.
+2. Sprint 1 — RESTful Microservices & TDD:
+   - Build RESTful microservices using Test-Driven Development (TDD).
+3. Sprint 2 — CI, GitHub Actions & Security:
+   - Automate testing and builds with GitHub Actions while integrating security checks into the CI pipeline.
+4. Sprint 3 — Containerization & CD (Docker, Kubernetes, OpenShift & Tekton):
+   - Containerize services with Docker,
+   - orchestrate them on Kubernetes,
+   - deploy to OpenShift,
+   - and automate continuous delivery with Tekton.
 
 ## Usage
 
